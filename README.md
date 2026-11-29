@@ -40,7 +40,7 @@ config/          database connection
 
 ## Run it locally
 
-You need a running MongoDB instance and the connection settings in `config/database.js`.
+You need a running MongoDB instance. Set these environment variables before starting: `MONGODB_URI`, `JWT_SECRET` and `TVDB_API_KEY`.
 
 ```bash
 npm install

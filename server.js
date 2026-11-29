@@ -14,7 +14,7 @@ const { validateUser } = require('./app/handlers/users');
 
 // APP
 const app = express();
-app.set('secretKey', '1234');
+app.set('secretKey', process.env.JWT_SECRET);
 
 // DB
 mongoose.connection.on('error', console.error.bind(console, 'Error connecting to MongoDB'));

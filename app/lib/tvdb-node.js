@@ -10,7 +10,7 @@ const fetch = require("node-fetch");
 const BASE_URL = 'https://api.thetvdb.com';
 const API_VERSION = 'V3.0.0';
 const AV_HEADER = `application/vnd.thetvdb.${API_VERSION}`;
-const API_KEY = 'c60336c8cf1830a45a71d020b1a7a181';
+const API_KEY = process.env.TVDB_API_KEY;
 const DEFAULT_LANG = 'en'
 
 class Client {
